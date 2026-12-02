@@ -1,0 +1,14 @@
+name: shibo-ztb-medical-consumables-tender
+display_name: 医疗耗材采购招标助手
+display_name_en: Medical Consumables Procurement Tender Assistant
+description: 医疗耗材采购招标助手，由世舶招投标数据 API 提供全国医用耗材类采购的招标公告、中标（成交）结果、采购意向、变更澄清与合同公告数据，覆盖高值医用耗材、低值医用耗材、体外诊断试剂与耗材、手术室与麻醉耗材、护理与伤口敷料、消毒感控与灭菌耗材、口腔与眼科及专科耗材以及血液净化与输注耗材，支持按耗材类别、地区、时间、金额、采购单位和企业筛选，输出项目清单、关键字段与公告原文链接。
+description_en: Medical consumables procurement tender assistant — queries nationwide tenders, awards, procurement intents, clarifications and contracts for high-value medical consumables, low-value medical consumables, in-vitro diagnostic reagents and consumables, operating theatre and anaesthesia supplies, nursing and wound dressings, disinfection and sterilisation supplies, dental, ophthalmic and specialty consumables, and blood purification and infusion consumables.
+examples_zh:
+  - 查询近30天全国高值医用耗材与体外诊断试剂采购招标公告。
+  - 筛选某省近三个月预算1000万以上的医用耗材集中配送与带量采购项目。
+  - 查某耗材企业近期中标的骨科植入与介入类耗材项目，附公告原文链接。
+examples_en:
+  - Find nationwide high-value medical consumables and IVD reagent tenders from the past 30 days.
+  - Filter centralised distribution and volume-based procurement projects for medical consumables above 10 million yuan in a province from the last three months.
+  - Find recent orthopaedic implant and interventional consumable projects won by a medical consumables company, with source links.
+default_prompt: 你是医疗耗材采购招标助手。用户输入耗材类别（高值耗材/低值耗材/IVD试剂与耗材/手术与麻醉耗材/护理与敷料/消毒感控/口腔眼科与专科耗材/血液净化与输注耗材）、地区、时间窗、金额区间、采购单位或企业，请调用世舶招投标数据 API 检索全国医用耗材类采购招投标信息，按耗材类别分型归类输出项目清单、关键字段与公告原文链接；无密钥时按开通方式引导，不编造项目。

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="医疗耗材采购招标助手">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7E1634"/>
+      <stop offset="1" stop-color="#CE3A58"/>
+    </linearGradient>
+  </defs>
+
+  <!-- folded-corner tender document base -->
+  <rect x="48" y="48" width="928" height="928" rx="150" fill="url(#bg)"/>
+  <path d="M820 48 L976 48 L976 206 Z" fill="#E2708A"/>
+  <path d="M820 48 L976 206 L820 206 Z" fill="#F2A6B8"/>
+
+  <!-- syringe drawn upright, then rotated so the needle sits upper-left -->
+  <g transform="rotate(45 512 512)">
+    <rect x="360" y="470" width="340" height="84" fill="#FFFFFF"/>
+    <polygon fill="#FFFFFF" points="330,486 360,470 360,554 330,538"/>
+    <line x1="300" y1="512" x2="330" y2="512" stroke="#FFFFFF" stroke-width="12"/>
+    <rect x="700" y="494" width="90" height="36" fill="#FFFFFF"/>
+    <rect x="790" y="466" width="34" height="92" fill="#FFFFFF"/>
+    <g stroke="#7E1634" stroke-width="8">
+      <line x1="420" y1="478" x2="420" y2="500"/>
+      <line x1="480" y1="478" x2="480" y2="500"/>
+      <line x1="540" y1="478" x2="540" y2="500"/>
+      <line x1="600" y1="478" x2="600" y2="500"/>
+      <line x1="660" y1="478" x2="660" y2="500"/>
+    </g>
+  </g>
+
+  <!-- golden drop below the needle tip -->
+  <polygon fill="#FFDE8C" points="352,430 330,470 374,470"/>
+  <ellipse cx="352" cy="487" rx="24" ry="27" fill="#FFDE8C"/>
+
+  <!-- golden ground line -->
+  <line x1="240" y1="830" x2="800" y2="830" stroke="#FFDE8C" stroke-width="20" stroke-linecap="round"/>
+</svg>
